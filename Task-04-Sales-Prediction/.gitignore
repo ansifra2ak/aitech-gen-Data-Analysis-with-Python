@@ -1,0 +1,4 @@
+
+# Local datasets and individual predictions
+/data/*.csv
+/outputs/sales_predictions.csv

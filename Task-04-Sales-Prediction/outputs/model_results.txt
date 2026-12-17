@@ -1,0 +1,67 @@
+
+SALES PREDICTION USING PYTHON
+============================================================
+
+Company: AI Tech Gen Technologies
+Task: 04
+
+DATASET SUMMARY
+------------------------------------------------------------
+Original records: 200
+Cleaned records: 200
+Training records: 160
+Testing records: 40
+Input features: 3
+
+MODEL COMPARISON
+------------------------------------------------------------
+            Model  CV_RMSE    MAE    MSE   RMSE     R2
+Linear Regression   1.6758 1.4608 3.1741 1.7816 0.8994
+    Random Forest   0.8955 0.6296 0.5736 0.7574 0.9818
+
+SELECTED MODEL
+------------------------------------------------------------
+Best model: Random Forest
+Selection: Lowest training cross-validation RMSE
+
+Test R-squared: 0.9818
+Test MAE: 0.6296
+Test RMSE: 0.7574
+
+KEY FINDINGS
+------------------------------------------------------------
+Strongest positive sales correlation:
+Tv
+
+Most important Random Forest feature:
+Tv
+
+ADVERTISING SCENARIOS
+------------------------------------------------------------
+             Scenario      tv  radio  newspaper  Predicted_Sales  Sales_Change
+             Baseline 150.650  21.20      25.60           14.838         0.000
+       Tv budget +10% 165.715  21.20      25.60           15.075         0.237
+    Radio budget +10% 150.650  23.32      25.60           15.088         0.250
+Newspaper budget +10% 150.650  21.20      28.16           14.838        -0.001
+
+RECOMMENDATIONS
+------------------------------------------------------------
+1. Investigate advertising channels associated with sales.
+2. Evaluate alternative advertising budget scenarios.
+3. Validate model recommendations through controlled tests.
+4. Monitor campaign costs and realized sales.
+5. Retrain models when new campaign data become available.
+
+LIMITATIONS
+------------------------------------------------------------
+The dataset contains advertising channels, not customer
+segments or time-series observations.
+
+Scenario predictions are model-based estimates, not causal
+effects or guaranteed sales improvements.
+
+Sales are expressed in thousands of units.
+
+PROJECT STATUS
+------------------------------------------------------------
+Successfully completed.
