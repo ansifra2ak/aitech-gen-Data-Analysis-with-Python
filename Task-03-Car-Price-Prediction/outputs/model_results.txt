@@ -1,0 +1,42 @@
+
+CAR PRICE PREDICTION WITH MACHINE LEARNING
+============================================================
+
+Company: AI Tech Gen Technologies
+Task: 03
+
+DATASET SUMMARY
+------------------------------------------------------------
+Original records: 205
+Cleaned records: 201
+Training records: 160
+Testing records: 41
+Selected features: 16
+
+MODEL COMPARISON
+------------------------------------------------------------
+            Model   CV_RMSE       MAE          MSE      RMSE    R2
+Linear Regression 2651.3409 2059.5270 1.101577e+07 3319.0006 0.910
+    Random Forest 2378.7694 1778.8619 7.828162e+06 2797.8852 0.936
+
+SELECTED MODEL
+------------------------------------------------------------
+Best model: Random Forest
+Selection: Lowest training cross-validation RMSE
+
+Test R-squared: 0.9360
+Test MAE: 1778.86
+Test MSE: 7828161.80
+Test RMSE: 2797.89
+
+LIMITATIONS
+------------------------------------------------------------
+The dataset contains historical automobile records.
+Predictions do not represent current automobile market prices.
+Brand is represented by manufacturer identity rather than
+a separately measured brand goodwill score.
+The dataset is relatively small.
+
+PROJECT STATUS
+------------------------------------------------------------
+Completed successfully.
