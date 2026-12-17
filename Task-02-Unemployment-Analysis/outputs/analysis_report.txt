@@ -1,0 +1,53 @@
+
+UNEMPLOYMENT ANALYSIS WITH PYTHON
+============================================================
+
+Company: AI Tech Gen Technologies
+Task: 02
+
+DATASET SUMMARY
+------------------------------------------------------------
+Cleaned historical records: 740
+Cleaned 2020 records: 267
+States/UTs represented: 27
+Average observed unemployment:
+12.24%
+
+KEY FINDINGS
+------------------------------------------------------------
+Highest average unemployment:
+Haryana - 27.48%
+
+Lowest average unemployment:
+Meghalaya - 3.87%
+
+Peak observed month:
+2020-05 - 23.24%
+
+COVID-19 PERIOD COMPARISON
+------------------------------------------------------------
+Comparable states/UTs: 27
+January-March 2020: 10.10%
+April-June 2020: 18.75%
+Change: +8.65 percentage points
+
+RECOMMENDATIONS
+------------------------------------------------------------
+1. Investigate regions with persistently high unemployment.
+2. Support employment generation and skill development.
+3. Monitor labour participation and unemployment together.
+4. Evaluate employment support during economic disruptions.
+5. Consider regional and rural-urban differences in policy.
+
+LIMITATIONS
+------------------------------------------------------------
+The reported averages are unweighted averages of available
+observations, not official national unemployment estimates.
+The COVID-19 comparison is descriptive and does not establish
+causation. State coverage can vary between months.
+The short observation period cannot establish reliable
+recurring seasonal patterns.
+
+PROJECT STATUS
+------------------------------------------------------------
+Analysis completed successfully.
